@@ -19,4 +19,4 @@ For [JSBox](https://apps.apple.com/jp/app/jsbox-learn-to-code/id1312014438)
 # Installation:
 
 
-Download `MasterHunong.box` from [releases](https://github.com/satoi8080/MasterHunong/releases) and install with JSBox
+Download `MasterHunong.box` from [releases](https://github.com/arsk-dev/MasterHunong/releases) and install with JSBox
